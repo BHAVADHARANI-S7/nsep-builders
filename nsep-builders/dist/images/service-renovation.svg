@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9e4d8"/><stop offset="1" stop-color="#f6f2e8"/></linearGradient></defs>
+<rect width="1200" height="800" fill="url(#s)"/>
+<circle cx="1010" cy="150" r="60" fill="#a2761f" opacity="0.35"/>
+<rect width="1200" height="700" fill="#e8e1d1"/><rect y="560" width="1200" height="140" fill="#9b7a3c"/><rect x="150" y="150" width="340" height="330" fill="#2b2b2b"/><rect x="162" y="162" width="316" height="306" fill="#a2761f" opacity="0.5"/><rect x="316" y="162" width="6" height="306" fill="#2b2b2b"/><rect x="560" y="420" width="460" height="150" rx="14" fill="#1c1c1c"/><rect x="560" y="360" width="460" height="90" rx="14" fill="#262626"/><rect x="600" y="570" width="12" height="40" fill="#111"/><rect x="970" y="570" width="12" height="40" fill="#111"/><rect x="1080" y="210" width="8" height="350" fill="#111"/><ellipse cx="1084" cy="200" rx="48" ry="30" fill="#a2761f"/><rect x="640" y="160" width="260" height="170" fill="#fff" stroke="#1a1a1a" stroke-width="10"/><rect x="670" y="190" width="200" height="110" fill="#a2761f" opacity="0.35"/>
+<rect y="700" width="1200" height="100" fill="#cfc7b4"/>
+<rect y="698" width="1200" height="4" fill="#a2761f"/>
+<text x="24" y="782" font-family="sans-serif" font-size="18" fill="#a2761f" opacity="0.9">Sample image – interior design</text>
+</svg>

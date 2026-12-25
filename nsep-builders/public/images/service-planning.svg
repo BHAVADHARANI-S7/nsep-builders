@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9e4d8"/><stop offset="1" stop-color="#f6f2e8"/></linearGradient></defs>
+<rect width="1200" height="800" fill="url(#s)"/>
+<circle cx="920" cy="150" r="60" fill="#a2761f" opacity="0.35"/>
+<rect x="180" y="300" width="560" height="400" fill="#262626"/><rect x="170" y="290" width="580" height="20" fill="#a2761f"/><rect x="680" y="420" width="360" height="280" fill="#efe9da"/><rect x="670" y="410" width="380" height="16" fill="#a2761f"/><rect x="220" y="350" width="480" height="230" fill="#a2761f" opacity="0.55"/><rect x="218" y="350" width="4" height="230" fill="#111"/><rect x="338" y="350" width="4" height="230" fill="#111"/><rect x="458" y="350" width="4" height="230" fill="#111"/><rect x="578" y="350" width="4" height="230" fill="#111"/><rect x="730" y="480" width="150" height="220" fill="#1a1a1a"/><rect x="560" y="686" width="260" height="14" fill="#d8d2c2" opacity="0.0"/><rect x="620" y="672" width="260" height="14" fill="#d8d2c2" opacity="0.0"/><rect x="680" y="658" width="260" height="14" fill="#d8d2c2" opacity="0.0"/><rect x="740" y="644" width="260" height="14" fill="#d8d2c2" opacity="0.0"/>
+<rect y="700" width="1200" height="100" fill="#cfc7b4"/>
+<rect y="698" width="1200" height="4" fill="#a2761f"/>
+<text x="24" y="782" font-family="sans-serif" font-size="18" fill="#a2761f" opacity="0.9">Sample image – exterior</text>
+</svg>
